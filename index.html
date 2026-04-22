@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Node.js | Guía Completa de Arquitectura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-overlay"></div>
+
+    <header class="hero">
+        <div class="logo">Node<span>.js</span></div>
+        <h1 class="fade-in">Arquitectura Orientada a Eventos</h1>
+        <p class="fade-in subtext">Más que un entorno de ejecución: una revolución en el escalado de aplicaciones.</p>
+        <div class="scroll-indicator">
+            <span>Más información abajo</span>
+            <div class="arrow"></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="content-block reveal">
+            <h2>¿Qué es realmente Node.js?</h2>
+            <p>Node.js es un entorno en tiempo de ejecución de JavaScript (runtime) de código abierto y multiplataforma. Su importancia radica en que rompió la barrera que limitaba a JavaScript exclusivamente al navegador (Frontend), llevándolo al lado del servidor (Backend).</p>
+            <p>Está construido sobre el <strong>motor V8 de Google Chrome</strong>, el cual transforma el código JavaScript directamente en código de máquina, eliminando la necesidad de un intérprete lento y garantizando una velocidad de ejecución excepcional.</p>
+        </section>
+
+        <section class="card-grid">
+            <div class="card reveal">
+                <div class="icon">🔄</div>
+                <h3>Event Loop</h3>
+                <p>A diferencia de lenguajes como Java o PHP que crean un hilo por cada usuario, Node usa un <strong>único hilo</strong> que delega tareas pesadas al sistema operativo, permitiendo manejar miles de conexiones concurrentes sin colapsar.</p>
+            </div>
+            <div class="card reveal">
+                <div class="icon">🚫</div>
+                <h3>I/O No Bloqueante</h3>
+                <p>Node no espera a que una lectura de base de datos o de archivos termine para seguir con la siguiente tarea. Envía la solicitud y sigue trabajando; cuando el dato está listo, una "callback" le avisa.</p>
+            </div>
+            <div class="card reveal">
+                <div class="icon">🛠️</div>
+                <h3>NPM & Ecosistema</h3>
+                <p>NPM (Node Package Manager) es la columna vertebral de Node. Con más de un millón de paquetes, permite a los desarrolladores compartir y reutilizar código de forma eficiente.</p>
+            </div>
+        </section>
+
+        <section class="info-section reveal">
+            <h2>¿Cuándo usar Node.js?</h2>
+            <div class="usage-grid">
+                <div class="usage-item">
+                    <h4>Aplicaciones en Tiempo Real (Real-time)</h4>
+                    <p>Chats, herramientas de colaboración (como Google Docs) y juegos online gracias a WebSockets.</p>
+                </div>
+                <div class="usage-item">
+                    <h4>Streaming de Datos</h4>
+                    <p>Ideal para procesar archivos mientras se cargan, como plataformas de video o audio.</p>
+                </div>
+                <div class="usage-item">
+                    <h4>Arquitectura de Microservicios</h4>
+                    <p>Su ligereza permite dividir una aplicación gigante en pequeños servicios comunicados entre sí.</p>
+                </div>
+                <div class="usage-item">
+                    <h4>APIs REST y GraphQL</h4>
+                    <p>Es el estándar actual para construir el Backend de aplicaciones móviles y aplicaciones web modernas (SPA).</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-block reveal footer-text">
+            <h2>El Futuro es JavaScript</h2>
+            <p>Node.js no solo cambió la forma en que programamos servidores, sino que unificó el lenguaje de toda la web. Al usar JavaScript en ambos lados del stack, los equipos de desarrollo son más rápidos, el código es más fácil de mantener y el rendimiento es superior.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
